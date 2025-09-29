@@ -16,7 +16,7 @@
 </p>
 
 ## Contributing and Collaborating
-
+sq
 Please see [CONTRIBUTING](https://github.com/vsouza/awesome-ios/blob/master/.github/CONTRIBUTING.md) and [CODE-OF-CONDUCT](https://github.com/vsouza/awesome-ios/blob/master/CODE_OF_CONDUCT.md) for details.
 
 ## Contents
