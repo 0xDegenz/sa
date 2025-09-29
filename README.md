@@ -5,7 +5,7 @@
 <p align="center">
     <img alt="awesome" src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" />
     <a href="https://ko-fi.com/M4M3WPRD"><img width="110" alt="Buy Me a Coffee" src="buy_me_a_coffee.png" /></a>
-</p>
+</p>qsq
 
 <p align="center">This project is supported by:
     <a href="https://www.digitalocean.com/?utm_medium=opensource&utm_source=awesome-ios">
